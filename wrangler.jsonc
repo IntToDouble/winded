@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "winded",
+  "compatibility_date": "2026-06-18",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "winded.inttodouble.com", "custom_domain": true }
+  ]
+}
